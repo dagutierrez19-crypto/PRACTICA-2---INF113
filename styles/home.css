@@ -1,0 +1,139 @@
+.pagina1{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.pagina1,.navbar,.navbar_li,.navbar_ul{
+    display: flex;
+}
+/*NAVBAR*/
+.caja1{
+    flex-grow: 1;
+    align-content: center;
+}
+.caja2{
+    flex-grow: 2;
+    align-content: center;
+}
+.caja3{
+    flex-grow: 1;
+    align-content: center;
+}
+.link{
+    color: #ffff;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+}
+.boton1, .boton2{
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.boton1{
+    color: #1173d4;
+    background-color: #1172d447;
+}
+.boton2{
+    color: #ffff;
+    background-color: #ffffff22;
+}
+/*SECCION HERO*/
+.seccion_contenido{
+    flex-direction: column;
+    display: flex;
+}
+.hero1{
+    background-image:url(../img/imagen1.jpg);
+    background-size:cover;
+}
+.fondo{
+    background-color: #1019229b;
+}
+.contenido1{
+    padding: 100px;
+    max-width: 60%;
+    margin: auto;
+    text-align: center;
+    color: #ffff;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    padding: 0px;
+    font-weight: 900;
+}
+.texto1{
+    text-align: center;
+    color: #ffffffbb;
+}
+.buscador{
+    display: flex;
+    width: auto;
+    padding: 10px;
+    background-color: #101922;
+    border-radius: 10px;
+}
+.buscador_barra{
+    width: 80%;
+    padding: 10px;
+    border: none;
+    color: #ffff;
+    background-color: transparent;
+}
+.buscador_boton{
+    width: 20%;
+    margin: 5px;
+    padding: 10px;
+    color: #ffff;
+    background-color: #1173d4;
+    border-radius: 5px;
+}
+/*SECCION TARJETAS*/
+.contenido2{
+    width: auto;
+    margin: auto;
+    align-content: center;
+    text-align: center
+}
+.h3{
+    font-size: 30px;
+}
+.texto2{
+    text-align: center;
+    color: #ffffffbb;
+}
+.tarjetas{
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.tarjeta1,.tarjeta2,.tarjeta3{
+    align-content: center;
+    display: inline-block;
+    width: 50%;
+    background-color: #1e293b;
+    padding: 20px;
+    margin: auto;
+}
+.tarjeta_icono{
+    width: 10%;
+    background: #1173d4;
+    text-decoration: none;
+    border-radius: 50%
+
+}
+.tarjeta_titulo{
+    font-weight: 700;
+    padding: 10px;
+
+}
+.tarjeta_subtitulo{
+    color: #ffffffbb;
+}

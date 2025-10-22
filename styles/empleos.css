@@ -1,0 +1,51 @@
+.pagina2,.navbar,.navbar_li,.navbar_ul{
+    display: flex;
+}
+.caja1{
+    flex-grow: 1;
+    align-content: center;
+}
+.caja2{
+    flex-grow: 2;
+    align-content: center;
+}
+.caja3{
+    flex-grow: 1;
+    align-content: center;
+}
+.link{
+    color: #ffff;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+}
+.boton1{
+    font-weight: 700;
+    text-decoration: none;
+    color: #1173d4;
+    background-color: #1172d447;
+    display: inline-block;
+    align-content: center;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.boton_foto{
+    margin: 10px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+/*SECCION*/
+.seccion_contenido{
+    flex-direction: column;
+    display: flex;
+}
+.contenido1{
+    padding: 110px;
+    max-width: 60%;
+    margin: auto;
+}
+
+
